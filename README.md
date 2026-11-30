@@ -26,7 +26,7 @@
 
 <tr>
   <td><strong>Languages</strong></td>
-  <td>Java, SQL</td>
+  <td>Java, SQL, Angular</td>
 </tr>
 
 <tr>
@@ -57,11 +57,6 @@
 <tr>
   <td><strong>DevOps</strong></td>
   <td>Docker, CI/CD, GitHub Actions, Maven</td>
-</tr>
-
-<tr>
-  <td><strong>Version Control</strong></td>
-  <td>Git, GitHub, GitLab</td>
 </tr>
 
 <tr>
