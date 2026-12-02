@@ -31,7 +31,7 @@
 
 <tr>
   <td><strong>Frameworks</strong></td>
-  <td>Spring Boot, Spring Data JPA, Hibernate</td>
+  <td>Spring Boot</td>
 </tr>
 
 <tr>
