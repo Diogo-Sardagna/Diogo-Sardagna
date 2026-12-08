@@ -77,12 +77,12 @@
 
 <table align="center">
   <tr>
-    <td><a href="https://github.com/Diogo-Sardagna/spring-ecommerce-api"><strong>E-commerce API</strong></a></td>
-    <td>REST API with Spring Boot, Spring Security/JWT, PostgreSQL and Docker</td>
+    <td><a href="https://github.com/Diogo-Sardagna/spring-ecommerce-monolith"><strong>E-commerce API (Monolith)</strong></a></td>
+    <td>Monolithic REST API with Spring Boot, Spring Security/JWT, PostgreSQL and Docker</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/SEU_USUARIO/NOME_DO_REPO"><strong>Project 2</strong></a></td>
-    <td>One-line description and main technologies</td>
+    <td><a href="https://github.com/Diogo-Sardagna/spring-ecommerce-microservices"><strong>E-commerce Platform (Microservices)</strong></a></td>
+    <td>Microservices evolution of the e-commerce API with Spring Boot, JPA and Docker</td>
   </tr>
 </table>
 
